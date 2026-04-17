@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10 service\\mos10_commonz\\mos10_commonz\\flexibar\\mesgs\\smallcmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|solutionrelative:mos10_commonz\\flexibar\\mesgs\\smallcmd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10 service\\mos10_commonz\\mos10_commonz\\utility\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|solutionrelative:mos10_commonz\\utility\\helper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10 service\\mos10_commonz\\mos10_commonz\\mos10_commonz.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|solutionrelative:mos10_commonz\\mos10_commonz.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10 service\\mos10_commonz\\mos10_commonz\\mos10_commonz.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|solutionrelative:mos10_commonz\\mos10_commonz.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|d:\\suttlejsoft\\ss - ntps5\\mos10 service\\mos10_commonz\\mos10_commonz\\flexibar\\mesgs\\smallcmddecodetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{117AFCE0-F03F-4AC4-8408-BC72634D7B1E}|MoS10_CommonZ\\MoS10_CommonZ.csproj|solutionrelative:mos10_commonz\\flexibar\\mesgs\\smallcmddecodetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MoS10_CommonZ",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "RelativeDocumentMoniker": "MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "RelativeToolTip": "MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-22T11:10:45.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MoS10_CommonZ",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "RelativeDocumentMoniker": "MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "RelativeToolTip": "MoS10_CommonZ\\MoS10_CommonZ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-11-22T11:07:48.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Helper.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\utility\\Helper.cs",
+              "RelativeDocumentMoniker": "MoS10_CommonZ\\utility\\Helper.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\utility\\Helper.cs",
+              "RelativeToolTip": "MoS10_CommonZ\\utility\\Helper.cs",
+              "ViewState": "AgIAALcAAAAAAAAAAAAswMAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:02:03.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SmallCmdDecodeTest.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\flexibar\\mesgs\\SmallCmdDecodeTest.cs",
+              "RelativeDocumentMoniker": "MoS10_CommonZ\\flexibar\\mesgs\\SmallCmdDecodeTest.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\flexibar\\mesgs\\SmallCmdDecodeTest.cs",
+              "RelativeToolTip": "MoS10_CommonZ\\flexibar\\mesgs\\SmallCmdDecodeTest.cs",
+              "ViewState": "AgIAAEwCAAAAAAAAAAAowF8CAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T11:01:31.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SmallCmd.cs",
+              "DocumentMoniker": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\flexibar\\mesgs\\SmallCmd.cs",
+              "RelativeDocumentMoniker": "MoS10_CommonZ\\flexibar\\mesgs\\SmallCmd.cs",
+              "ToolTip": "D:\\SuttlejSoft\\SS - NTPS5\\Mos10 Service\\MoS10_CommonZ\\MoS10_CommonZ\\flexibar\\mesgs\\SmallCmd.cs",
+              "RelativeToolTip": "MoS10_CommonZ\\flexibar\\mesgs\\SmallCmd.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAewHYBAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-22T10:53:59.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
